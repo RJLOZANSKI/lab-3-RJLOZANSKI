@@ -1,0 +1,15 @@
+@page
+@model lab_3_RJLOZANSKI.Pages.TimeModel
+@{
+    ViewData["Title"] = "Time";
+}
+<div class="text-center">
+  <p>Time: @DateTime.Now</p>
+</div>
+  <p>@Model.Message</p>
+  <ul>
+    @foreach (var num in Model.LuckyNumbers)
+    {
+        <li>@num</li>
+    }
+  </ul>
